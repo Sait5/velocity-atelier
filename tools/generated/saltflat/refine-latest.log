@@ -1,7 +1,7 @@
-00:00.875  blend            | Read blend: "C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\generated\saltflat\saltflat-speed-test.blend"
-C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\refine-saltflat-environment.py:122: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:00.875  blend            | Read blend: "C:\Users\Admin\Documents\Velocity Atelier\apex\tools\generated\saltflat\saltflat-speed-test.blend"
+C:\Users\Admin\Documents\Velocity Atelier\apex\tools\refine-saltflat-environment.py:122: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   mat=bpy.data.materials.get(name) or bpy.data.materials.new(name);mat.use_nodes=True
-C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\refine-saltflat-environment.py:244: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\Admin\Documents\Velocity Atelier\apex\tools\refine-saltflat-environment.py:244: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
   world=scene.world;world.use_nodes=True
 Информация: Сохранено как "saltflat-speed-test.blend"
 INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll

@@ -1,7 +1,6 @@
-from pathlib import Path
 import bpy
 from mathutils import Vector
-bpy.ops.wm.open_mainfile(filepath=str(Path(__file__).with_name("Tourbillon-source.blend")))
+bpy.ops.wm.open_mainfile(filepath='C:/Users/Admin/Documents/Velocity Atelier/apex/tools/generated/Tourbillon-source.blend')
 for mat in bpy.data.materials:
  objects=[o for o in bpy.context.scene.objects if o.type=='MESH' and mat in list(o.data.materials)]
  pts=[o.matrix_world@v.co for o in objects for v in o.data.vertices]

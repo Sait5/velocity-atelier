@@ -1,4 +1,3 @@
-from pathlib import Path
 import bpy, math
 from mathutils import Vector
 bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
@@ -37,4 +36,4 @@ center=(lo+hi)/2
 bpy.ops.object.camera_add(location=(center.x,center.y,hi.z+200)); camera=bpy.context.object; camera.rotation_euler=(0,0,0); camera.data.type='ORTHO'; camera.data.ortho_scale=max(hi.x-lo.x,hi.y-lo.y)*1.15
 bpy.context.scene.camera=camera
 bpy.ops.object.light_add(type='SUN',location=(0,0,100)); bpy.context.object.data.energy=2; bpy.context.object.rotation_euler=(.3,-.3,0)
-s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.samples=8; s.render.resolution_x=1200; s.render.resolution_y=1200; s.render.resolution_percentage=100; s.world.color=(.3,.3,.3); s.render.filepath=str(Path(__file__).resolve().parents[1] / "tools/coast-top.png"); bpy.ops.render.render(write_still=True)
+s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.samples=8; s.render.resolution_x=1200; s.render.resolution_y=1200; s.render.resolution_percentage=100; s.world.color=(.3,.3,.3); s.render.filepath=r'C:\Users\Admin\Documents\Velocity Atelier\apex\tools\coast-top.png'; bpy.ops.render.render(write_still=True)

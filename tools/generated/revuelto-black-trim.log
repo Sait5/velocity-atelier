@@ -504,8 +504,8 @@
 14:57:52 | INFO: Blender create Mesh node trunkLiner_a_LODS ID08_rubber.001
 14:57:52 | INFO: Blender create Mesh node trunkLiner_a_LODS ID10_steel.001
 14:57:52 | INFO: glTF import finished in 2.21s
-00:03.984  render           | Saved: 'C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\generated\revuelto-black-trim-0.png'
-00:04.156  render           | Saved: 'C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\generated\revuelto-black-trim-1.png'
+00:03.984  render           | Saved: 'C:\Users\Admin\Documents\Velocity Atelier\apex\tools\generated\revuelto-black-trim-0.png'
+00:04.156  render           | Saved: 'C:\Users\Admin\Documents\Velocity Atelier\apex\tools\generated\revuelto-black-trim-1.png'
 Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
 
 Blender quit

@@ -643,7 +643,7 @@ DracoDecoder | Dec18:17:28 | INFO: Blender create Mesh node fer_f142_10_s_lod0_g
 18:17:28 | INFO: glTF import finished in 1.99s
 DOOR door_L [-0.7327569723129272, 0.7753030061721802, 0.6514692306518555] bounds [[-0.7274785041809082, 0.5758418440818787, 0.20149999856948853], [0.5519614219665527, 1.1338549852371216, 1.1337989568710327]]
 DOOR door_R [-0.7327569723129272, -0.774696946144104, 0.6514692306518555] bounds [[-0.7266582250595093, -1.1338562965393066, 0.20150017738342285], [0.5527820587158203, -0.5753938555717468, 1.1337872743606567]]
-C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\generated\inspect-ferrari-side.py:8: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\Admin\Documents\Velocity Atelier\apex\tools\generated\inspect-ferrari-side.py:8: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   if m.use_nodes:
 INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
 INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll

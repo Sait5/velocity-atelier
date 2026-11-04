@@ -57,7 +57,7 @@
 17:46:28 | INFO: Blender create Mesh node polySurface616_w:Porsche_911GT39922_2025_Wheel1C_3D_3DWheel1C_Material1_0.001
 17:46:28 | INFO: Blender create Mesh node polySurface615_w:Porsche_911GT39922_2025_Wheel1C_3D_3DWheel1C_Material1_0.001
 17:46:28 | INFO: glTF import finished in 0.86s
-C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\build-door-mechanisms.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\Admin\Documents\Velocity Atelier\apex\tools\build-door-mechanisms.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
 porsche L axis [-0.7300000190734863, -0.8799999952316284, 0.699999988079071] new painted-panel intersections [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 porsche R axis [-0.7300000190734863, 0.8799999952316284, 0.699999988079071] new painted-panel intersections [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

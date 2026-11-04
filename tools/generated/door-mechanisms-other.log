@@ -641,7 +641,7 @@ DracoDecoder | Dec17:35:18 | INFO: Blender create Mesh node fer_f142_10_s_lod0_g
 17:35:16 | INFO: Blender create Mesh node w:M_Tire_Highcar_ferrari_458spider_2013_Mesh_lod0_w:phong15SG1_0.004
 17:35:16 | INFO: Draco Decoder: Decode primitive w:M_Tire_Highcar_ferrari_458spider_2013_Mesh_lod0_w:phong15SG1_0.004
 17:35:16 | INFO: glTF import finished in 0.05s
-C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\build-door-mechanisms.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+C:\Users\Admin\Documents\Velocity Atelier\apex\tools\build-door-mechanisms.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
 ferrari L axis [-0.7577569484710693, 0.9800000190734863, 0.6514692306518555] new painted-panel intersections [137, 26, 0, 0, 0, 0, 0, 33, 33, 20, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 ferrari R axis [-0.7577569484710693, -0.9800000190734863, 0.6514692306518555] new painted-panel intersections [139, 28, 0, 0, 0, 0, 0, 33, 33, 20, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]

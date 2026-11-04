@@ -5,7 +5,7 @@
   "limitations": "The source has varying harmonics and multiple transitions, then a decaying tail. No stable genuine idle identified. The four loops are unpitched derived sections; low/mid/high names are relative control bands, not measured RPM.",
   "assets": [
     {
-      "output": "..\\assets-research\\supplied-audio\\engine-idle-proxy.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\engine-idle-proxy.wav",
       "source": "C:\\Users\\Admin\\Downloads\\zvuk-dvigatelja-ferrari-458-spider.mp3",
       "source_sha256": "67c5a329ba9a5eb0cbe371eaa38c3721120e2dd851e82bdb79c77aaa9b49a8c4",
       "source_start_seconds": 20.7,
@@ -30,7 +30,7 @@
       "loop_boundary_sample_delta": 0.002960205078125
     },
     {
-      "output": "..\\assets-research\\supplied-audio\\engine-low.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\engine-low.wav",
       "source": "C:\\Users\\Admin\\Downloads\\zvuk-dvigatelja-ferrari-458-spider.mp3",
       "source_sha256": "67c5a329ba9a5eb0cbe371eaa38c3721120e2dd851e82bdb79c77aaa9b49a8c4",
       "source_start_seconds": 14.05,
@@ -55,7 +55,7 @@
       "loop_boundary_sample_delta": 0.000518798828125
     },
     {
-      "output": "..\\assets-research\\supplied-audio\\engine-mid.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\engine-mid.wav",
       "source": "C:\\Users\\Admin\\Downloads\\zvuk-dvigatelja-ferrari-458-spider.mp3",
       "source_sha256": "67c5a329ba9a5eb0cbe371eaa38c3721120e2dd851e82bdb79c77aaa9b49a8c4",
       "source_start_seconds": 15.2,
@@ -80,7 +80,7 @@
       "loop_boundary_sample_delta": 0.00634765625
     },
     {
-      "output": "..\\assets-research\\supplied-audio\\engine-high.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\engine-high.wav",
       "source": "C:\\Users\\Admin\\Downloads\\zvuk-dvigatelja-ferrari-458-spider.mp3",
       "source_sha256": "67c5a329ba9a5eb0cbe371eaa38c3721120e2dd851e82bdb79c77aaa9b49a8c4",
       "source_start_seconds": 16.85,
@@ -105,7 +105,7 @@
       "loop_boundary_sample_delta": 0.000885009765625
     },
     {
-      "output": "..\\assets-research\\supplied-audio\\door-open.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\door-open.wav",
       "source": "C:\\Users\\Admin\\Downloads\\Звук открытия двери у Феррари.mp3",
       "source_sha256": "5fd85820fb9f2bc3b83d859fe9cabb58c73fb80d4fc89d03aa65b9aa8380f628",
       "source_start_seconds": 0.0,
@@ -130,7 +130,7 @@
       "loop_boundary_sample_delta": null
     },
     {
-      "output": "..\\assets-research\\supplied-audio\\seat-creak-entry.wav",
+      "output": "C:\\Users\\Admin\\Documents\\Velocity Atelier\\assets-research\\supplied-audio\\seat-creak-entry.wav",
       "source": "C:\\Users\\Admin\\Downloads\\Звук скрипа сиденья внутри автомобиля Феррари.mp3",
       "source_sha256": "92880cef2dc659380ab836fc023fea3288a1395a45915281e5d01093154de24a",
       "source_start_seconds": 0.53,

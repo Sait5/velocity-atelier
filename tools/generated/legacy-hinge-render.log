@@ -504,7 +504,7 @@
 12:56:00 | INFO: Blender create Mesh node trunkLiner_a_LODS ID08_rubber.001
 12:56:00 | INFO: Blender create Mesh node trunkLiner_a_LODS ID10_steel.001
 12:56:00 | INFO: glTF import finished in 2.18s
-00:04.375  render           | Saved: 'C:\Users\Admin\Documents\ChatGPT\Velocity Atelier\apex\tools\generated\legacy-hinge-fragment.png'
+00:04.375  render           | Saved: 'C:\Users\Admin\Documents\Velocity Atelier\apex\tools\generated\legacy-hinge-fragment.png'
 Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
 
 Blender quit
