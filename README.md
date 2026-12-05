@@ -4,8 +4,6 @@
 
 Приватный 3D-шоурум на Nuxt 4, Vue 3, TypeScript и Three.js: осмотр автомобилей, настройка отделки, вход в салон и поездка со звуком двигателя.
 
-![Ferrari в студии](docs/images/showroom.jpg)
-
 ## Текущее состояние
 
 **Автомобили.** Восемь подробных моделей: Lamborghini Revuelto, Porsche 911 GT3 (992.2), Ferrari 458 Italia, Bugatti Tourbillon, McLaren 750S, Aston Martin Valhalla, Mercedes-AMG GT 63 S 4-Door и Koenigsegg Jesko Attack.
@@ -184,11 +182,7 @@ blender --background --python tools/blender-hinges/<скрипт>.py -- <пут�
 
 Приватный 3D-шоурум на Nuxt 4, Vue 3, TypeScript и Three.js. Первый этап — Ferrari 458 Italia: осмотр, настройка отделки, салон и движение со звуком двигателя.
 
-![Ferrari в студии](docs/images/showroom.jpg)
-
 ![Салон Ferrari](docs/images/cabin.jpg)
-
-![Режим движения](docs/images/drive.jpg)
 
 
 В движении доступны две карты: **«Тоннель»** (judefelix, прямая повторяющаяся дорога) и **«Скалистое побережье»** (новая карта Velocity Atelier, 3 км). Выбор через кнопку «Сменить карту», без фотографий. Прямой вход на побережье: `/drive/revuelto/?map=coast`. Повороты выполняются автоматически по новой плавной траектории. Объёмный склон справа, скалистый обрыв и море слева, дорожные материалы и камень PBR, умеренная растительность. Старый скан Metazeon удалён из runtime. Ресурсы предыдущей карты освобождаются при переключении.
@@ -261,8 +255,6 @@ Door assemblies include inner painted shells, edge seals and latches; the two-ph
 #### Проверенный вид Revuelto
 
 ![Revuelto: собранные двери и тёмная студия](docs/images/revuelto-doors.jpg)
-
-![Revuelto: положение камеры водителя](docs/images/revuelto-cabin.jpg)
 
 Неподвижные непрозрачные поверхности объединяются в адаптере для отрисовки: 270 видимых объектов вместо 560, без изменения 547 717 треугольников. Стёкла, двери и вращающиеся колёса остаются отдельными. Исходные узлы сохраняются для работы с моделью, но часть статических узлов скрыта в пользу объединённых поверхностей.
 
